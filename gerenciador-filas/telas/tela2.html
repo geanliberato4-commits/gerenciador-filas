@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Gerar Senha</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body id="bgImage" style="background-size:cover;background-position:center;">
+<h2>Gerar Senha</h2>
+<label>Nome do Motorista:</label><input id="nome"><br>
+<label>Placa:</label><input id="placa"><br>
+<label>Tipo de Atendimento:</label>
+<select id="tipo">
+<option value="checklist">Checklist</option>
+<option value="atendimento">Atendimento Geral</option>
+<option value="pendencia">Pendência Operacional</option>
+<option value="erro">Erro Banco de Dados</option>
+<option value="nf">NF Travada</option>
+<option value="descarga">Descarga</option>
+</select><br>
+<button onclick="gerarSenha()">Gerar Senha</button>
+<script src="/socket.io/socket.io.js"></script>
+<script src="../scripts/script_tela2.js"></script>
+</body>
+</html>

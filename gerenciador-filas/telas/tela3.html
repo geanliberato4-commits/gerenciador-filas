@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Painel Atendente</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body id="bgImage" style="background-size:cover;background-position:center;">
+<h2>Painel Atendente/Admin</h2>
+<label>Vídeo da Tela de Chamada:</label>
+<input id="videoURL" placeholder="https://www.youtube.com/watch?v=XXXX"><br>
+<label>Imagem de Fundo Tela 2 e 3:</label>
+<input type="file" id="bgUpload" accept="image/*"><br>
+<label>Tempo para voltar ao fullscreen (segundos):</label>
+<input id="tempo" type="number" min="3" value="10"><br>
+<button onclick="salvarConfig()">Salvar Configurações</button>
+<button onclick="limpar()">Limpar Chamada</button>
+<script src="/socket.io/socket.io.js"></script>
+<script src="../scripts/script_tela3.js"></script>
+</body>
+</html>

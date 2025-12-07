@@ -1,0 +1,5 @@
+body { margin:0; font-family: Arial; background:#eafaf1; color:#333; }
+h2 { color: #006400; }
+button { padding:10px 15px; background:#006400; color:white; border:none; cursor:pointer; }
+button:hover { background:#004d00; }
+input, select { padding:5px; font-size:16px; margin-bottom:10px; width:200px; }
